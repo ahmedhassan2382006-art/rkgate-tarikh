@@ -3,8 +3,8 @@
  "description": "مكتبة عربية: التاريخ والتراجم والرحلات",
  "generated": "2026-12-07",
  "source": "نصوص عربية بصيغة UTF-8 من archive.org (نسخ OCR لطبعات قبل 1930 في الغالب)، ومجموعة OpenITI (مشروع KITAB)، وويكي مصدر، ومشروع Constitute للدساتير. تجميع: مكتبة أبو، دفعة 7 ديسمبر 2026.",
- "total_books": 4275,
- "total_bytes": 3483910507,
+ "total_books": 4359,
+ "total_bytes": 3550210095,
  "layout": "مستويين: مجلد لكل حرف لاتيني (a-z) فيه الكتب اللي اسم ملفها اللاتيني يبدأ بالحرف ده بعد شيل البادئة al-. الكتب اللي اسمها مش لاتيني تتجمع في مجلد _. اسم الملف: slug لاتيني من العنوان + رقم الكتاب الفريد (5 أرقام) يمنع أي تصادم. العنوان والمؤلف بالعربي كاملين في index.json.",
  "quality_note": "مؤشر جودة القراءة (0-1) مقتبس من فحص OCR في المصدر؛ كل الكتب التي لها مؤشر أقل من 0.5. الكتب بدون مؤشر نصوص كاملة من OpenITI أو ويكي مصدر أو نصوص رسمية.",
  "books_with_quality_index": 856,
@@ -12,8 +12,8 @@
  "sections": [
   {
    "name": "_",
-   "books": 2200,
-   "bytes": 1607121329,
+   "books": 2228,
+   "bytes": 1628844480,
    "files": [
     {
      "title": "=0",
@@ -1396,6 +1396,54 @@
      "path": "_/009845-ktab-alaalaq-alnfysa-21486.txt"
     },
     {
+     "title": "01",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 548097,
+     "bytes": 936191,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/01-34605.txt"
+    },
+    {
+     "title": "01 8450 1",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 495050,
+     "bytes": 865761,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/01-8450-1-34636.txt"
+    },
+    {
+     "title": "01 أضواء على الاستعمار الفرنسي للجزائر مسعود مجاهد الجزائري",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 86213,
+     "bytes": 151724,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/01-adwa-ala-alastamar-alfrnsy-lljzar-msawd-mjahd-aljzary-34511.txt"
+    },
+    {
+     "title": "01 العالم قبل النبوة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 6494,
+     "bytes": 11382,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/01-alaalm-qbl-alnbwa-34428.txt"
+    },
+    {
      "title": "010165 - مختصر كتاب البلدان",
      "author": "ابن الفقيه، أحمد بن محمد",
      "year": "1882",
@@ -2536,6 +2584,18 @@
      "path": "_/017492-frwyd-hyath-w-thlylh-alnfsa-23234.txt"
     },
     {
+     "title": "018 الخصومة في مهدية السودان محمد إبراهيم أبو سليم",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1056391,
+     "bytes": 1872171,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/018-alkhswma-fy-mhdya-alswdan-mhmd-ibrahym-abw-slym-34516.txt"
+    },
+    {
      "title": "018085_الكون_و_الفساد_؛_فى_ميليسوس_و_فى_اكسينوفان_و_فى_غرغياس",
      "author": "سانتهلير، بارتلمى",
      "year": "1900",
@@ -2558,6 +2618,90 @@
      "section": "التاريخ",
      "collection": "arabic-history-part1",
      "path": "_/018678-alkwn-w-alfsad-w-ytlwh-ktab-fa-mylysws-w-fa-aksynwfan-15034.txt"
+    },
+    {
+     "title": "019 منهجية الاصلاح الاقتصادي عبد الوهاب عثمان موسى ج 2",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 475529,
+     "bytes": 832614,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/019-mnhjya-alaslah-alaqtsady-abd-alwhab-athman-mwsa-j-2-34513.txt"
+    },
+    {
+     "title": "02 125470",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 315130,
+     "bytes": 546313,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/02-125470-34522.txt"
+    },
+    {
+     "title": "02 146059",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 688688,
+     "bytes": 1163949,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/02-146059-34606.txt"
+    },
+    {
+     "title": "02",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 383785,
+     "bytes": 628965,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/02-35672.txt"
+    },
+    {
+     "title": "02 السيرة النبوية لابن هشام جلد دوم",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 605003,
+     "bytes": 1046965,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/02-alsyra-alnbwya-labn-hsham-jld-dwm-35580.txt"
+    },
+    {
+     "title": "02 بهجة المحافي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 339606,
+     "bytes": 588007,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/02-bhja-almhafy-35663.txt"
+    },
+    {
+     "title": "021 Mahmoud As A Human Being Batool M Taha",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 457327,
+     "bytes": 804179,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/021-mahmoud-as-a-human-being-batool-m-taha-34512.txt"
     },
     {
      "title": "021933_التاريخ_الاوروبى_الحديث_و_المعاصر",
@@ -2584,6 +2728,18 @@
      "path": "_/021934-altarykh-alawrwba-alhdyth-w-almaasr-15036.txt"
     },
     {
+     "title": "022 History Of The Nile Valley Unity Mohamed F Shoukry",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 990734,
+     "bytes": 1735460,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/022-history-of-the-nile-valley-unity-mohamed-f-shoukry-34514.txt"
+    },
+    {
      "title": "022497 - احلام الفلاسفة",
      "author": "موسى، سلامة",
      "year": "1900",
@@ -2606,6 +2762,30 @@
      "section": "التاريخ",
      "collection": "arabic-history-part1",
      "path": "_/022755-ktaba-alhdyth-alnbwa-wjmah-wtdwynh-wsfat-ahlh-15038.txt"
+    },
+    {
+     "title": "023 صفحات من تاريخ الحركة الوطنية مذكرات علي حامد",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 110550,
+     "bytes": 198607,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/023-sfhat-mn-tarykh-alhrka-alwtnya-mdhkrat-aly-hamd-35450.txt"
+    },
+    {
+     "title": "‎⁨ 023 صفحات من تاريخ الحركة الوطنية مذكرات علي حامد⁩",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 108942,
+     "bytes": 195507,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/023-sfhat-mn-tarykh-alhrka-alwtnya-mdhkrat-aly-hamd-35500.txt"
     },
     {
      "title": "023033_اضواء_على_السنة_المحمدية،_او،_دفاع_عن_الحديث",
@@ -2716,6 +2896,30 @@
      "path": "_/025983-alrhla-alyabanya-14107.txt"
     },
     {
+     "title": "026 On The Edge Of The Islamic World Richard Hill",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 501795,
+     "bytes": 873723,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/026-on-the-edge-of-the-islamic-world-richard-hill-35621.txt"
+    },
+    {
+     "title": "026 Political Islam And Fugitive Capital Kh Safwat",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 324677,
+     "bytes": 570499,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/026-political-islam-and-fugitive-capital-kh-safwat-35622.txt"
+    },
+    {
      "title": "026279_الضوء_اللامع_لاهل_القرن_التاسع",
      "author": "السخاوي، محمد بن عبد الرحمن",
      "year": "1900",
@@ -2738,6 +2942,18 @@
      "section": "التاريخ",
      "collection": "library-part2",
      "path": "_/026279-aldw-allama-lahl-alqrn-altasa-23235.txt"
+    },
+    {
+     "title": "027 Footnotes On The Text Youssef Fadol",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 273629,
+     "bytes": 484216,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/027-footnotes-on-the-text-youssef-fadol-35624.txt"
     },
     {
      "title": "027714_الطالع_السعيد_الجامع_لاسماء_الفضلاء_والرواة_بأعلى_الصعيد",
@@ -4072,6 +4288,18 @@
      "path": "_/027999-ktab-rhla-abn-btwta-almsmaa-thfa-alnzar-fa-ghrab-alam-20753.txt"
     },
     {
+     "title": "028 ا Al Sayed Abdul Rahman Al Mahdi Jassim Dh Al Douri",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 416290,
+     "bytes": 709023,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/028-a-al-sayed-abdul-rahman-al-mahdi-jassim-dh-al-douri-35623.txt"
+    },
+    {
      "title": "028001 - تاريخ الحضارة",
      "author": "كرد على، محمد",
      "year": "1908",
@@ -4840,6 +5068,30 @@
      "path": "_/030034-alqran-wshyja-almslmyn-23537.txt"
     },
     {
+     "title": "031 Sudan Short Cut To Decay Shareef Hareer",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 602451,
+     "bytes": 1048141,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/031-sudan-short-cut-to-decay-shareef-hareer-37000.txt"
+    },
+    {
+     "title": "032 A Dialogue With The Elite Mansour Khalid",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 308118,
+     "bytes": 543868,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/032-a-dialogue-with-the-elite-mansour-khalid-37021.txt"
+    },
+    {
      "title": "032067 - حاضر العالم الاسلامى",
      "author": "ستودارد، لوثروب",
      "year": "1924",
@@ -4850,6 +5102,18 @@
      "section": "التاريخ",
      "collection": "arabic-history-part1",
      "path": "_/032067-hadr-alaalm-alaslama-15122.txt"
+    },
+    {
+     "title": "0330 019 001 019",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 8063,
+     "bytes": 12852,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/0330-019-001-019-37002.txt"
     },
     {
      "title": "033429 - كتاب خطط الشام",
@@ -5128,6 +5392,18 @@
      "path": "_/033485-khdyja-am-almmnyn-10657.txt"
     },
     {
+     "title": "035 Southern Sudan In Arab Imagination Mansour Khalid",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 976761,
+     "bytes": 1744424,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/035-southern-sudan-in-arab-imagination-mansour-khalid-37018.txt"
+    },
+    {
      "title": "035266_عبقرى_الاصلاح_والتعليم_الاستاذ_الامام_محمد_عبده",
      "author": "العقاد، عباس محمود",
      "year": "1900",
@@ -5294,6 +5570,18 @@
      "section": "التاريخ",
      "collection": "arabic-history-part1",
      "path": "_/039063-alalaqat-byn-jmhwrya-amalfa-walmslmyn-fa-msr-walsham-15147.txt"
+    },
+    {
+     "title": "04 مصر للمصريين سليم خليل النقاش ♦",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 519757,
+     "bytes": 901979,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/04-msr-llmsryyn-slym-khlyl-alnqash-38292.txt"
     },
     {
      "title": "043672 - الامم الغنية والامم الفقيرة",
@@ -5608,6 +5896,30 @@
      "path": "_/049617-abn-khldwn-mqdma-almqdma-drs-w-mntkhbat-23543.txt"
     },
     {
+     "title": "05 77612",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 667190,
+     "bytes": 1185521,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/05-77612-39597.txt"
+    },
+    {
+     "title": "‎⁨ 05 أمير تاج السر سيرة الوجع⁩",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 192901,
+     "bytes": 341304,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/05-amyr-taj-alsr-syra-alwja-40701.txt"
+    },
+    {
      "title": "050545_كتاب_الطب_والتجارة_=_Medicine_and_commerce",
      "author": "عبده، نجيب طنوس",
      "year": "1921",
@@ -5822,6 +6134,18 @@
      "section": "التاريخ",
      "collection": "arabic-history-part1",
      "path": "_/052878-alqsm-alraba-fa-shara-njd-walhjaz-walaraq-15171.txt"
+    },
+    {
+     "title": "‎⁨053 تاريخ كردفان السياسي عوض العطا⁩",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 281686,
+     "bytes": 490088,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/053-tarykh-krdfan-alsyasy-awd-alata-39402.txt"
     },
     {
      "title": "053475 - ديوان المتنبى وشرحه",
@@ -24124,6 +24448,18 @@
      "path": "_/199785-tarykh-awrba-alhdytha-wathar-hdartha-14915.txt"
     },
     {
+     "title": "19التاريخ",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 721281,
+     "bytes": 1239718,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/19altarykh-35572.txt"
+    },
+    {
      "title": "2",
      "author": "",
      "year": "",
@@ -30160,8 +30496,8 @@
   },
   {
    "name": "d",
-   "books": 61,
-   "bytes": 54696137,
+   "books": 62,
+   "bytes": 55122829,
    "files": [
     {
      "title": "الدعوة بعد وفاة الشيخ محمد بن عبد الوهاب في عهد الدولة السعودية 1414 H",
@@ -30186,6 +30522,18 @@
      "section": "التاريخ",
      "collection": "archive-ar-pd-part3",
      "path": "d/al-dhkhyra-alsnya-fy-tarykh-aldwla-almrynya-09321.txt"
+    },
+    {
+     "title": "الدكتور علي جمعة إلى أين؟ - طلحة محمد المسير",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 241350,
+     "bytes": 426692,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "d/al-dktwr-aly-jmaa-ila-ayn-tlha-mhmd-almsyr-34420.txt"
     },
     {
      "title": "الدكتور ولسون",
@@ -33123,8 +33471,8 @@
   },
   {
    "name": "i",
-   "books": 49,
-   "bytes": 53393074,
+   "books": 50,
+   "bytes": 53420730,
    "files": [
     {
      "title": "الإعلام بفضل الصلاة على النبي صلى الله عليه وسلم والسلام الإعلام بفضل الصلاة على النبي صلى الله عليه وسلم",
@@ -33545,6 +33893,18 @@
      "section": "التاريخ",
      "collection": "library-part2",
      "path": "i/isbat-al-nubuvvat-23811.txt"
+    },
+    {
+     "title": "إشارات ابن عجيبة سورة يس مختصر",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 15748,
+     "bytes": 27656,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "i/isharat-abn-ajyba-swra-ys-mkhtsr-38225.txt"
     },
     {
      "title": "إسماعيل أو في ظلال الأهرام",
@@ -35189,8 +35549,8 @@
   },
   {
    "name": "k",
-   "books": 302,
-   "bytes": 249301097,
+   "books": 303,
+   "bytes": 249739241,
    "files": [
     {
      "title": "الكافى فى تاريخ مصر القديم والحديث",
@@ -38793,6 +39153,18 @@
      "path": "k/ktb-almqryzy-1-tbaat-nadra-w-qdyma-w-mlwna-23758.txt"
     },
     {
+     "title": "كتب عن الأنباط",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 249018,
+     "bytes": 438144,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "k/ktb-an-alanbat-39546.txt"
+    },
+    {
      "title": "كتب عن تاريخ بلاد الحرمين و نجد - طبعات نادرة و قديمة و ملونة",
      "author": "",
      "year": "1300",
@@ -39223,8 +39595,8 @@
   },
   {
    "name": "m",
-   "books": 309,
-   "bytes": 266633611,
+   "books": 326,
+   "bytes": 280330850,
    "files": [
     {
      "title": "المعارك الفاصلة فى التاريخ",
@@ -39623,6 +39995,30 @@
      "path": "m/al-mkhtsr-alsghyr-fy-syra-albshyr-w-alndhyr-abn-jmaaa-23504.txt"
     },
     {
+     "title": "المختصر في اخبار البشر 2",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 483997,
+     "bytes": 845927,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/al-mkhtsr-fy-akhbar-albshr-2-34394.txt"
+    },
+    {
+     "title": "المختصر في اخبار البشر",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 445036,
+     "bytes": 773384,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/al-mkhtsr-fy-akhbar-albshr-34395.txt"
+    },
+    {
      "title": "المختصر من كتاب السياق لتأريخ نيسابور",
      "author": "عبد الغافر بن إسماعيل بن عبد الغافر ابن محمد الفارسيّ (ت 600هـ)",
      "year": "",
@@ -39839,6 +40235,18 @@
      "path": "m/al-mqtbs-mn-anba-alandls-13499.txt"
     },
     {
+     "title": "المقتفي على كتاب الروضتين المعروف بتاريخ البرزالي - البرزالي الإشبيلي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 955547,
+     "bytes": 1635523,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/al-mqtfy-ala-ktab-alrwdtyn-almarwf-btarykh-albrzaly-albrzaly-38281.txt"
+    },
+    {
      "title": "المرأة فى التاريخ والشرائع",
      "author": "بيهم، محمد جميل",
      "year": "1921",
@@ -39899,6 +40307,18 @@
      "path": "m/al-mraslat-alrsmya-albrytanya-almtalqa-balhrb-alhadr-rytana-09396.txt"
     },
     {
+     "title": "المرجع في تاريخ علم الكلام - تقديم العلامة حسن الشافعي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 950322,
+     "bytes": 1564886,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/al-mrja-fy-tarykh-alm-alklam-tqdym-alalama-hsn-alshafay-35606.txt"
+    },
+    {
      "title": "المؤرخون في مصر في القرن ١٥م ال ٩هـ",
      "author": "",
      "year": "1949",
@@ -39945,6 +40365,18 @@
      "section": "التاريخ",
      "collection": "archive-ar-pd-part3",
      "path": "m/al-msala-almsrya-fa-dwrha-alakhyr-mjmwaa-tshml-ala-tqryr-ljn-09398.txt"
+    },
+    {
+     "title": "المشهد التاريخي - كيف يرسم المؤرخون خارطة الماضي - لويس غاديس- ت. شكري مجاهد",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 313632,
+     "bytes": 545423,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/al-mshhd-altarykhy-kyf-yrsm-almrkhwn-kharta-almady-lwys-ghad-34206.txt"
     },
     {
      "title": "المسجد الحرام في قلب الملك عبدالعزيز",
@@ -40077,6 +40509,30 @@
      "section": "التاريخ",
      "collection": "openiti-rest-part5",
      "path": "m/al-mwaaz-w-aliatbar-bdhkr-alkhtt-w-alathar-alkhtt-almqryzya-13501.txt"
+    },
+    {
+     "title": "الموسوعة الكبري لمشاهير الكرد عبر التاريخ محمد علي الصويركي الكردي - الدار العرب",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 480082,
+     "bytes": 833759,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/al-mwswaa-alkbry-lmshahyr-alkrd-abr-altarykh-mhmd-aly-alswyr-34496.txt"
+    },
+    {
+     "title": "الموسوعة التاريخية ( 0) الإمام الهادي ج 1",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 17581,
+     "bytes": 29897,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/al-mwswaa-altarykhya-0-alimam-alhady-j-1-34604.txt"
     },
     {
      "title": "المظالم فى سوريا و العراق و الحجاز",
@@ -40233,6 +40689,18 @@
      "section": "التاريخ",
      "collection": "openiti-rest-part3",
      "path": "m/maalm-alalma-12425.txt"
+    },
+    {
+     "title": "معالم تاريخ الانسانية",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 356370,
+     "bytes": 377745,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/maalm-tarykh-alansanya-38244.txt"
     },
     {
      "title": "معارضات قصيدة يا ليل الصب للحصرى القيروانى",
@@ -41039,6 +41507,30 @@
      "path": "m/mjahl-afryqya-06912.txt"
     },
     {
+     "title": "مجلة الدعوة 07 1981",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 127118,
+     "bytes": 216595,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mjla-aldawa-07-1981-39596.txt"
+    },
+    {
+     "title": "مجلة ليكسوس ـ العدد الثاني ـ ماي 2016",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 122166,
+     "bytes": 215704,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mjla-lyksws-aladd-althany-may-2016-35626.txt"
+    },
+    {
      "title": "مجلة ليكسوس ـ في التاريخ والعلوم الانسانية ـ العدد الأول ـأبريل 2016م",
      "author": "",
      "year": "2016",
@@ -41049,6 +41541,18 @@
      "section": "التاريخ",
      "collection": "arabic-history-part3",
      "path": "m/mjla-lyksws-fy-altarykh-walalwm-alansanya-aladd-alawl-abryl-14076.txt"
+    },
+    {
+     "title": "مجلة تاريخ المغرب العدد 05",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 355436,
+     "bytes": 606402,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mjla-tarykh-almghrb-aladd-05-40658.txt"
     },
     {
      "title": "مجمع الفائدة",
@@ -41207,6 +41711,18 @@
      "path": "m/mkhtsr-alsyra-alnbwya-labn-hsham-23796.txt"
     },
     {
+     "title": "مختصر السيرة النبوية لابن هشام أحمد بن عثمان المزيد",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 247545,
+     "bytes": 431946,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mkhtsr-alsyra-alnbwya-labn-hsham-ahmd-bn-athman-almzyd-35487.txt"
+    },
+    {
      "title": "مختصر دلائل النبوة لأبي نعيم",
      "author": "أبو نعيم الأصبهاني",
      "year": "1438",
@@ -41325,6 +41841,18 @@
      "section": "التاريخ",
      "collection": "archive-ar-pd-part4",
      "path": "m/mkhtsr-nhda-alhsyn-aw-slsla-hwadth-tarykhya-hwl-faj-hma-al-06935.txt"
+    },
+    {
+     "title": "مختصر تاريخ أذربيجان محمود إسماعيل، ترجمة رفيق عليوف و رامز مرسالوف",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 71480,
+     "bytes": 127611,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mkhtsr-tarykh-adhrbyjan-mhmwd-ismaayl-trjma-rfyq-alywf-w-ram-35445.txt"
     },
     {
      "title": "مختصر تاريخ بغداد",
@@ -42371,6 +42899,18 @@
      "path": "m/mraa-alhrmyn-aw-alrhlat-alhjazya-walhj-wmshaarh-aldynya-mhla-06956.txt"
     },
     {
+     "title": "مرأة الزمان",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 760746,
+     "bytes": 1336042,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mraa-alzman-34523.txt"
+    },
+    {
      "title": "مراسيم اعتماد اسم «دولة فلسطين» (2013)",
      "author": "محمود عباس",
      "year": "",
@@ -42897,6 +43437,42 @@
      "section": "التاريخ",
      "collection": "أجزاء المكتبة 16-19",
      "path": "m/mwlf-dfaa-blqna-29265.txt"
+    },
+    {
+     "title": "موسوعة «المنهج التربوي للسيرة النبوية» للشيخ منير محمد الغضبان",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 545102,
+     "bytes": 950235,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mwswaa-almnhj-altrbwy-llsyra-alnbwya-llshykh-mnyr-mhmd-alghd-36963.txt"
+    },
+    {
+     "title": "موسوعة اليهود واليهودية - عبد الوهاب المسيرى",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1181071,
+     "bytes": 2100723,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mwswaa-alyhwd-walyhwdya-abd-alwhab-almsyra-38086.txt"
+    },
+    {
+     "title": "موسوعة تاريخ الأديان فراس السوّاح",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 635200,
+     "bytes": 1105437,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mwswaa-tarykh-aladyan-fras-alswah-39389.txt"
     },
     {
      "title": "ميزان المعدلة في شأن البسملة ميزان المعدلة في شأن البسملة",
@@ -45325,8 +45901,8 @@
   },
   {
    "name": "s",
-   "books": 106,
-   "bytes": 97427981,
+   "books": 112,
+   "bytes": 105301853,
    "files": [
     {
      "title": "السعادة والاسعاد في السيرة الانسانية",
@@ -45351,6 +45927,18 @@
      "section": "التاريخ",
      "collection": "archive-ar-pd-part3",
      "path": "s/al-shaqa-iq-al-nu-maniyah-fi-ulama-al-dawlah-al-uthmaniyah-09145.txt"
+    },
+    {
+     "title": "الشفا بتعريف حقوق المصطفى للقاضي عياض، ومعه حاشية مزيل الخفاء عن ألفاظ الشفا للإ",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1149877,
+     "bytes": 1988184,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "s/al-shfa-btaryf-hqwq-almstfa-llqady-ayad-wmah-hashya-mzyl-alk-34426.txt"
     },
     {
      "title": "الشهيد",
@@ -45423,6 +46011,18 @@
      "section": "التاريخ",
      "collection": "openiti-rest-part5",
      "path": "s/al-shqaq-alnamany-fy-alma-aldwl-al-athmany-13019.txt"
+    },
+    {
+     "title": "الصحيح المسند من الشمائل المحمدية",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 514943,
+     "bytes": 889970,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "s/al-shyh-almsnd-mn-alshmal-almhmdya-34427.txt"
     },
     {
      "title": "الشيخ العلامة والأديب الرحالة محمد بن ناصر العبودي",
@@ -45603,6 +46203,18 @@
      "section": "التاريخ",
      "collection": "archive-ar-pd-part3",
      "path": "s/al-syra-aljamaa-mn-almajzat-allamaa-09338.txt"
+    },
+    {
+     "title": "السيرة النبوية في ضوء الكتاب والسنة - د. عبد المهدي بن عبد القادر بن عبد الهادي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 278626,
+     "bytes": 484048,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "s/al-syra-alnbwya-fy-dw-alktab-walsna-d-abd-almhdy-bn-abd-alqa-36962.txt"
     },
     {
      "title": "السيرة النبوية وأخبار الخلفاء",
@@ -45915,6 +46527,18 @@
      "section": "التاريخ",
      "collection": "archive-ar-pd-part3",
      "path": "s/sfwa-alaatbar-bmstwda-alamsar-w-alaqtar-09652.txt"
+    },
+    {
+     "title": "صفوة التفاسير 01",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1472446,
+     "bytes": 2581852,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "s/sfwa-altfasyr-01-34632.txt"
     },
     {
      "title": "صحائف من حياة، او، مذكرات المرحوم محمد",
@@ -46289,6 +46913,18 @@
      "path": "s/slsla-hwadth-tarmhya-hwl-fajaa-alamam-syda-alhsyn-18809.txt"
     },
     {
+     "title": "سلسلة صفحات من تاريخ مصر ج 05 تاريخ مصر من عهد المماليك الي نهاية حكم اسماعيل جو",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 474308,
+     "bytes": 837699,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "s/slsla-sfhat-mn-tarykh-msr-j-05-tarykh-msr-mn-ahd-almmalyk-al-39595.txt"
+    },
+    {
      "title": "صقة (لمغوب",
      "author": "الباحوذه مى",
      "year": "",
@@ -46599,13 +47235,25 @@
      "section": "التاريخ",
      "collection": "archive-ar-pd-part3",
      "path": "s/syra-mstfa-kmal-basha-wtarykh-alhrka-altrkya-alwtnya-fa-alan-09638.txt"
+    },
+    {
+     "title": "سيرة و مسيرة الصادق المهدي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 611346,
+     "bytes": 1092119,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "s/syra-w-msyra-alsadq-almhdy-38336.txt"
     }
    ]
   },
   {
    "name": "t",
-   "books": 315,
-   "bytes": 271837736,
+   "books": 343,
+   "bytes": 293027996,
    "files": [
     {
      "title": "al Tadhkirah fī mudāwāt al amrāḍ",
@@ -46728,6 +47376,18 @@
      "path": "t/al-tarykh-alkbyr-tarykh-abn-aby-khythma-13007.txt"
     },
     {
+     "title": "التاريخ المعتبر في أنباء من غبر",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 22334,
+     "bytes": 35475,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/al-tarykh-almatbr-fy-anba-mn-ghbr-36949.txt"
+    },
+    {
      "title": "التاريخ الصغير",
      "author": "البخاري (ت 256هـ)",
      "year": "",
@@ -46738,6 +47398,42 @@
      "section": "التاريخ",
      "collection": "openiti-rest-part3",
      "path": "t/al-tarykh-alsghyr-12283.txt"
+    },
+    {
+     "title": "التاريخ السرى لمصر - محسن محمد",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 328428,
+     "bytes": 566594,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/al-tarykh-alsra-lmsr-mhsn-mhmd-34392.txt"
+    },
+    {
+     "title": "التاريخ السياسي لععنيزة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 6373,
+     "bytes": 10987,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/al-tarykh-alsyasy-laanyza-38243.txt"
+    },
+    {
+     "title": "التاريخ السياسي للمغرب ماستر 01",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 88610,
+     "bytes": 153152,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/al-tarykh-alsyasy-llmghrb-mastr-01-34393.txt"
     },
     {
      "title": "الطب والتحنيط فى عهد الفراعنة",
@@ -46990,6 +47686,18 @@
      "section": "التاريخ",
      "collection": "archive-ar-pd-part3",
      "path": "t/al-tmryn-ala-alhrwb-sna-1922-09218.txt"
+    },
+    {
+     "title": "الطرازي، موسوعة التاريخ الإسلامي والحضارة الإسلامية لبلاد السند والبنجاب",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 546501,
+     "bytes": 912185,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/al-trazy-mwswaa-altarykh-alislamy-walhdara-alislamya-lblad-a-34517.txt"
     },
     {
      "title": "Al-Trkh al-kabr",
@@ -47544,6 +48252,18 @@
      "path": "t/tarykh-abn-ywns-alsdfy-13049.txt"
     },
     {
+     "title": "تاريخ ابن يوسف",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 221435,
+     "bytes": 378242,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/tarykh-abn-ywsf-39593.txt"
+    },
+    {
      "title": "تاريخ أبي بشر هارون بن حاتم التميمي - مخطوط تاريخ أبي بشر هارون بن حاتم التميمي - مخطوط",
      "author": "أبو بشر هارون بن حاتم التميمي البزاز (ت 249هـ)",
      "year": "",
@@ -47652,6 +48372,18 @@
      "path": "t/tarykh-ahmd-bn-aba-yaqwb-bn-jafr-bn-whb-abn-wadh-alkat-yaqwb-09441.txt"
     },
     {
+     "title": "تاريخ آل ماضي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 99878,
+     "bytes": 173499,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/tarykh-al-mady-35620.txt"
+    },
+    {
      "title": "تاريخ آل زرارة",
      "author": "أبوغالب الزراري (ت 368هـ)",
      "year": "",
@@ -47686,6 +48418,18 @@
      "section": "التاريخ",
      "collection": "wikisource-ar-part1",
      "path": "t/tarykh-aladab-alarbya-fy-alrba-alawl-mn-alqrn-alashryn-1926-01734.txt"
+    },
+    {
+     "title": "تاريخ العلم 6 أجزاء - جورج سارتون",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 695293,
+     "bytes": 1214356,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/tarykh-alalm-6-ajza-jwrj-sartwn-38290.txt"
     },
     {
      "title": "تاريخ العلماء النحويين من البصريين و الكوفيين و غيرهم",
@@ -47734,6 +48478,42 @@
      "section": "التاريخ",
      "collection": "archive-ar-pd-part3",
      "path": "t/tarykh-alama-alqbtya-09446.txt"
+    },
+    {
+     "title": "تاريخ العمارة الاسلامية والفنون التطبيقية بالمغرب الأقصى- الجزء الأول",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 440483,
+     "bytes": 760943,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/tarykh-alamara-alaslamya-walfnwn-alttbyqya-balmghrb-alaqsa-a-34515.txt"
+    },
+    {
+     "title": "تاريخ العمارة الاسلامية والفنون التطبيقية بالمغرب الأقصى - الجزء الثاني",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 261167,
+     "bytes": 442172,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/tarykh-alamara-alaslamya-walfnwn-alttbyqya-balmghrb-alaqsa-a-35625.txt"
+    },
+    {
+     "title": "تاريخ العمارة الإسلامية والفنون التطبيقية بالمغرب الأقصى",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 441790,
+     "bytes": 762269,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/tarykh-alamara-alislamya-walfnwn-alttbyqya-balmghrb-alaqsa-38291.txt"
     },
     {
      "title": "تاريخ الامم و الملوك ( أ ) - الطبري - طبعة نادرة و قديمة و ملونة",
@@ -48108,6 +48888,42 @@
      "path": "t/tarykh-aljmayat-alsrya-walhrkat-alhdama-mtdmna-syrha-wn-la-09449.txt"
     },
     {
+     "title": "تاريخ الجزائر الثقافي ج 01",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 779687,
+     "bytes": 1379269,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/tarykh-aljzar-althqafy-j-01-34520.txt"
+    },
+    {
+     "title": "تاريخ الجزائر الثقافي ج 03",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 696242,
+     "bytes": 1231220,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/tarykh-aljzar-althqafy-j-03-36948.txt"
+    },
+    {
+     "title": "تاريخ الجزائر الثقافي ج 03",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 700258,
+     "bytes": 1239760,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/tarykh-aljzar-althqafy-j-03-37001.txt"
+    },
+    {
      "title": "تاريخ الجزائر في القديم والحديث 3 (1964) - محمد الميلي",
      "author": "",
      "year": "",
@@ -48288,6 +49104,18 @@
      "path": "t/tarykh-alqrn-altasa-ashr-fa-awrba-mndh-ahd-althwra-al-alazma-09473.txt"
     },
     {
+     "title": "تاريخ القصيم السياسي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 151895,
+     "bytes": 267462,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/tarykh-alqsym-alsyasy-39594.txt"
+    },
+    {
      "title": "تاريخ الرومانيين من بناء رومية الى تلاشى الحكومة الجمهورية",
      "author": "نجيب طراد",
      "year": "1886",
@@ -48432,6 +49260,18 @@
      "path": "t/tarykh-alyhwd-fa-blad-alarb-fa-aljahlya-wsdr-alaslam-09481.txt"
     },
     {
+     "title": "تاريخ اليهود يوسيفوس اليهود",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 329222,
+     "bytes": 585731,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/tarykh-alyhwd-ywsyfws-alyhwd-34518.txt"
+    },
+    {
      "title": "تاريخ اليمن، المسمى، فرجة الهموم والحزن فى حوادث وتاريخ اليمن",
      "author": "الواسعي، عبد الواسع بن يحيى",
      "year": "1927",
@@ -48526,6 +49366,18 @@
      "section": "التاريخ",
      "collection": "archive-ar-pd-part3",
      "path": "t/tarykh-bkhara-mndh-aqdm-alaswr-hta-alasr-alhadr-09484.txt"
+    },
+    {
+     "title": "تاريخ بني إسرائيل وجزيرة العرب",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 871703,
+     "bytes": 1507041,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/tarykh-bny-israyl-wjzyra-alarb-35627.txt"
     },
     {
      "title": "تاريخ برقة الإسلامي في الفترة من القرن الخامس حتى الربع الأول من القرن العاشر الهجري من 400 925 هـ خزانة",
@@ -48694,6 +49546,18 @@
      "section": "التاريخ",
      "collection": "archive-ar-pd-part3",
      "path": "t/tarykh-kldw-wathwr-histoire-de-la-chaldee-et-de-l-assyrie-09497.txt"
+    },
+    {
+     "title": "تاريخ مديرية خط الإستواء الأمير عمر طوسون 3 اجزاء",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 465462,
+     "bytes": 799145,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/tarykh-mdyrya-kht-alistwa-alamyr-amr-twswn-3-ajza-34521.txt"
     },
     {
      "title": "تاريخ ملوك الحيرة",
@@ -49044,6 +49908,18 @@
      "path": "t/tarykh-tkwyn-alshf-almsrya-yhtwa-ala-tarykh-kl-jry-sra-mn-09485.txt"
     },
     {
+     "title": "تاريخ تطوان محمد داود",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 902766,
+     "bytes": 1581314,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/tarykh-ttwan-mhmd-dawd-34519.txt"
+    },
+    {
      "title": "تاريخ توت عنخ امون محرر مصر العظيم وهو بحث اثرى نفي واحوال",
      "author": "ق. ى",
      "year": "1925",
@@ -49212,6 +50088,18 @@
      "path": "t/text-cross-29384.txt"
     },
     {
+     "title": "texts التاريخ المعتبر في أنباء من غبر",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 370831,
+     "bytes": 647833,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/texts-altarykh-almatbr-fy-anba-mn-ghbr-36950.txt"
+    },
+    {
      "title": "THA L AS 5-A",
      "author": "",
      "year": "",
@@ -49246,6 +50134,30 @@
      "section": "التاريخ",
      "collection": "أجزاء المكتبة 16-19",
      "path": "t/thalass-a-29286.txt"
+    },
+    {
+     "title": "تهذيب سيرة ابن هشام 01",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 289638,
+     "bytes": 497958,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/thdhyb-syra-abn-hsham-01-34538.txt"
+    },
+    {
+     "title": "تهذيب سيرة ابن هشام 02",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 278926,
+     "bytes": 472929,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/thdhyb-syra-abn-hsham-02-35638.txt"
     },
     {
      "title": "The biographical dictionary of illustrious men chiefly at the beginning of Islamism;",
@@ -50376,6 +51288,78 @@
      "path": "t/twrj-atab-29187.txt"
     },
     {
+     "title": "تيسير الوصول 01",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 433170,
+     "bytes": 702692,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/tysyr-alwswl-01-34540.txt"
+    },
+    {
+     "title": "تيسير الوصول 02",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 411439,
+     "bytes": 667006,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/tysyr-alwswl-02-35639.txt"
+    },
+    {
+     "title": "تيسير الوصول 03",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 464578,
+     "bytes": 765692,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/tysyr-alwswl-03-37015.txt"
+    },
+    {
+     "title": "تيسير الوصول 04",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 443772,
+     "bytes": 731628,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/tysyr-alwswl-04-38303.txt"
+    },
+    {
+     "title": "تيسير الوصول الى جامع الاصول 01",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 990409,
+     "bytes": 1679447,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/tysyr-alwswl-ala-jama-alaswl-01-34541.txt"
+    },
+    {
+     "title": "تيسير الوصول الى جامع الاصول 02",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 595342,
+     "bytes": 1024259,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/tysyr-alwswl-ala-jama-alaswl-02-35640.txt"
+    },
+    {
      "title": "تزيين الممالك بمناقب الإمام مالك",
      "author": "جلال الدين السيوطي (ت 911هـ)",
      "year": "",
@@ -50777,8 +51761,8 @@
   },
   {
    "name": "w",
-   "books": 43,
-   "bytes": 34445989,
+   "books": 45,
+   "bytes": 35368563,
    "files": [
     {
      "title": "الواسطة فى معرفة احوال مالطة وكشف المخبا عن فنون اوربا",
@@ -50841,6 +51825,18 @@
      "path": "w/al-wfa-btaryf-fdal-almstfa-alwfa-btaryf-fdal-almstfa-t-almar-13042.txt"
     },
     {
+     "title": "الوهابيون تاريخ ما أهمله التاريخ",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 218658,
+     "bytes": 389465,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "w/al-whabywn-tarykh-ma-ahmlh-altarykh-39589.txt"
+    },
+    {
      "title": "الوسيلة العظمى",
      "author": "القادرى، محمد برهان الدين",
      "year": "1913",
@@ -50863,6 +51859,18 @@
      "section": "التاريخ",
      "collection": "archive-ar-pd-part3",
      "path": "w/al-wsyla-alazma-09418.txt"
+    },
+    {
+     "title": "الوسيط في التاريخ الدولي للمغرب د. عبد الهادي التازي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 304650,
+     "bytes": 533109,
+     "section": "tarikh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "w/al-wsyt-fy-altarykh-aldwly-llmghrb-d-abd-alhady-altazy-36997.txt"
     },
     {
      "title": "الوطنية العثمانية",
